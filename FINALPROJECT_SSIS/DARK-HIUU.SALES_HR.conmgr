@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="DARK-HIUU.SALES_HR"
+  DTS:DTSID="{CA165D74-9E48-4513-8787-24CD84E36BE3}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=DARK-HIUU;Initial Catalog=SALES_HR;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-FINALPROJECT-{CA165D74-9E48-4513-8787-24CD84E36BE3}DARK-HIUU.SALES_HR;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

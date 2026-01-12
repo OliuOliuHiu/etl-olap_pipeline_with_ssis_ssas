@@ -1,0 +1,336 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="72586b58-39dd-4236-ab06-32a031c7369b" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Time</ID>
+  <Name>Dim Time</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2434" scrolltop="-4187" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="8387" y="13824" backcolor="16777215" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="0100000090019e330100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Time" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3029" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000d50b000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Time" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2434</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-4187</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="6245548c-1e24-43d7-ab5d-4a1746aa284d">
+    <DataSourceViewID>SALES HR</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="efb0aea4-72f2-41b9-9687-cea5bd7baaf7">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="e8780384-ecb3-4ccb-b881-81c47fdb140d">
+      <ID>Date Key</ID>
+      <Name>Date Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c215f56d-ee7d-48bb-804c-f7a2fc3dd751">
+          <DataType>Date</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d1d9c67d-4382-4b35-8a22-1a60e1dfaaf5">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>DateKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="b43ff5ef-3fd4-4dcf-9e45-636bb3dfb052">
+          <AttributeID>The Day</AttributeID>
+          <Name>The Day</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a6fffbac-9598-4e0a-8efd-6ff41c288240">
+          <AttributeID>The Day Name</AttributeID>
+          <Name>The Day Name</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="39e6df82-b8f6-43f9-b8b4-8cf0d35db072">
+          <AttributeID>The Week</AttributeID>
+          <Name>The Week</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="4578c26e-7fec-4e99-8dc9-a3edac317381">
+          <AttributeID>The ISO Week</AttributeID>
+          <Name>The ISO Week</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="9b3d115d-7807-417b-bae7-bba63b052436">
+          <AttributeID>The Day Of Week</AttributeID>
+          <Name>The Day Of Week</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="17421cb4-458c-4387-a354-078f420bdbe8">
+          <AttributeID>The Month</AttributeID>
+          <Name>The Month</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="b3ae27d6-5a69-4487-b6e3-985d98f66570">
+          <AttributeID>The Month Name</AttributeID>
+          <Name>The Month Name</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="91dba19b-dcde-41c7-a340-6db9e5563edc">
+          <AttributeID>The Quarter</AttributeID>
+          <Name>The Quarter</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5e7e84bd-dfee-4e07-b363-ddc75351735f">
+          <AttributeID>The Year</AttributeID>
+          <Name>The Year</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="30e54783-dcca-4f09-979d-e803cd91ac66">
+          <AttributeID>The First Of Month</AttributeID>
+          <Name>The First Of Month</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f2c73c87-a29a-4001-a2bb-dc057a98fc7a">
+          <AttributeID>The Last Of Year</AttributeID>
+          <Name>The Last Of Year</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="02ac59dc-2a27-4a83-bda3-64bbc6170cce">
+          <AttributeID>The Day Of Year</AttributeID>
+          <Name>The Day Of Year</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="e54f2093-5c40-4e17-9042-ac1d9e6fc809">
+      <ID>The Day</ID>
+      <Name>The Day</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="485c5a30-be3e-4097-878b-7e4796a47e5b">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="472879e2-c19d-4cd6-a72f-44208e5de8cf">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>TheDay</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="e036ce89-cfd1-4de3-b014-b4bb433c7135">
+      <ID>The Day Name</ID>
+      <Name>The Day Name</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="aba2a227-4099-4df7-a7d5-5a4d82bf07bd">
+          <DataType>WChar</DataType>
+          <DataSize>30</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6cc4dd26-bd21-44ba-94a6-7ba12fb33f44">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>TheDayName</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="8662531f-dcc2-4faf-bcb0-c7ab2b54cfe7">
+      <ID>The Week</ID>
+      <Name>The Week</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e18ff089-d5a2-48a1-b903-9d68b19ba719">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="bdb3916a-d6f3-4341-a0e0-fc13cd32da3b">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>TheWeek</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="29f5f29d-df0e-465a-aeb2-c13b84797693">
+      <ID>The ISO Week</ID>
+      <Name>The ISO Week</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="be0cf4ff-b02f-4c68-a888-1993b5e9e36f">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b66201cb-41e5-41cc-8f40-bd2208f0a555">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>TheISOWeek</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="cba52729-98b9-431c-a0b3-bb515e836cc9">
+      <ID>The Day Of Week</ID>
+      <Name>The Day Of Week</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="52a9d5f7-f416-4912-b190-f875ff6aded4">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f5d8631a-5c80-41cb-8997-c6251cb7d958">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>TheDayOfWeek</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="742ecc81-d2d3-4f5f-b307-86036acf970a">
+      <ID>The Month</ID>
+      <Name>The Month</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3d3ee47b-edf4-4261-bec0-40c2693d8a38">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2a1cdb32-45b8-4dd7-b4aa-c2a99adf59ea">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>TheMonth</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="3c4faf72-ed49-418b-82b9-3487970f10d1">
+      <ID>The Month Name</ID>
+      <Name>The Month Name</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="f2bca952-30db-41b0-94c7-56642f69beb1">
+          <DataType>WChar</DataType>
+          <DataSize>30</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="05d09a52-a082-40bf-8c40-70595adf0b32">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>TheMonthName</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="b164cad1-c0c1-4370-8600-85dc30371f0a">
+      <ID>The Quarter</ID>
+      <Name>The Quarter</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d44a0f39-6284-45c7-aa68-15fe22ce7eb9">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="9a226627-dd55-4c73-8381-fdb1b17e8159">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>TheQuarter</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a517d771-bb48-4acc-914c-ecfced83f0d6">
+      <ID>The Year</ID>
+      <Name>The Year</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="95fd3684-92a0-4222-8d56-b925af2e4dbe">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2f7a9aac-bf83-4f5b-984c-369158eac01f">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>TheYear</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ef7e6912-dd49-4404-abcc-3be10d34a53e">
+      <ID>The First Of Month</ID>
+      <Name>The First Of Month</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1579d99a-d4b3-4268-9bc2-15888aeb4f7e">
+          <DataType>WChar</DataType>
+          <DataSize>10</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0ed39264-c280-4f3a-b345-b0b74c480870">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>TheFirstOfMonth</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="4d6c47f5-71a9-446b-9fbd-f87b59d3827f">
+      <ID>The Last Of Year</ID>
+      <Name>The Last Of Year</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2b63048d-84ff-4310-a309-8ef5722a5db3">
+          <DataType>WChar</DataType>
+          <DataSize>10</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="9c7f4fd8-c038-40e0-bc7e-037b566c7e96">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>TheLastOfYear</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ce9c7236-989e-4c70-946d-9bdabe51bbd8">
+      <ID>The Day Of Year</ID>
+      <Name>The Day Of Year</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="0f270f7d-f989-4b9a-abc0-88e8d6ec335f">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="22b7b815-9e06-4123-a9c9-ce52c6b9cd53">
+            <TableID>dbo_Dim_Time</TableID>
+            <ColumnID>TheDayOfYear</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

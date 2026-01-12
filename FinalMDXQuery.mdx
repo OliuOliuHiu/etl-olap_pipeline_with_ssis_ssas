@@ -1,0 +1,124 @@
+--Slice for Shift
+SELECT {[Measures].[Training Cost]} ON COLUMNS,
+    NON EMPTY 
+    CROSSJOIN(
+        [Dim Training].[Training Type].[Training Type].Members,
+        [Dim Employee].[Department].[Department].Members) ON ROWS
+FROM 
+	[SALES HR]
+WHERE 
+    ([Dim Shift].[Shift ID].&[3]);
+
+
+--Slice for territory
+SELECT {[Measures].[Revenue]} ON COLUMNS,
+    NON EMPTY 
+    CROSSJOIN(
+		[Dim Product].[Product Subcategory].[Product Subcategory].Members as productSubcategory,  
+		[Dim Time].[The Year].[The Year].Members as Year) ON ROWS
+FROM 
+	[SALES HR]
+WHERE 
+    ([Dim Territory].[Country Region Code].&[US]);
+
+--Dice for Shift and Training
+SELECT 
+	NON EMPTY ({[Measures].[Salary]} * 
+         {[Dim Shift].[Shift ID].&[1],[Dim Shift].[Shift ID].&[2]}) ON COLUMNS,
+    NON EMPTY {[Dim Employee].[First Name].[First Name].ALLMEMBERS} ON ROWS
+FROM 
+    (SELECT {[Dim Training].[Training Outcome].&[Completed]} ON COLUMNS 
+        FROM [SALES HR]);
+
+--Dice for Product and Territory
+SELECT 
+	NON EMPTY ({[Measures].[Revenue]} * 
+         {[Dim Time].[The Year].&[2012],[Dim Time].[The Year].&[2013]}) ON COLUMNS,
+    NON EMPTY {[Dim Product].[Product Subcategory].[Product Subcategory].ALLMEMBERS} ON ROWS
+FROM 
+    (SELECT {[Dim Territory].[Group].&[Europe],[Dim Territory].[Group].&[North America]} ON COLUMNS 
+        FROM [SALES HR]);
+
+SELECT NON EMPTY {([Dim Product].[Product Subcategory].[Product Subcategory].ALLMEMBERS * [Ship Date].[The Year].&[2014])}ON COLUMNS,
+NON EMPTY {([Dim Customer].[First Name].[First Name].ALLMEMBERS * [Dim Territory].[Name].[Name]ALLMEMBERS)} ON ROWS
+FROM (SELECT({[Dim Product].[Product Subcategory].&[Mountain Bikes]}) ON
+COLUMNS
+FROM (SELECT({[Dim Territory].[Name].&[France]}) ON
+COLUMNS
+FROM [SALES HR])) WHERE ([Measures].[Fact Sales Count])
+
+WITH 
+SET [Selected Year] AS
+    {[Dim Time].[The Year].&[2014]}
+SET [Selected Subcategories] AS
+    [Dim Product].[Product Subcategory].[Product Subcategory].ALLMEMBERS
+SET [Selected Territories] AS
+    {[Dim Territory].[Name].&[Australia], [Dim Territory].[Name].&[France]}
+
+SELECT 
+NON EMPTY 
+    ([Selected Subcategories] * [Selected Year]) ON COLUMNS,
+NON EMPTY 
+    ([Dim Customer].[First Name].[First Name].ALLMEMBERS * [Dim Territory].[Group].[Group].ALLMEMBERS) ON ROWS
+FROM [SALES HR]
+WHERE ([Measures].[Fact Sales Count])
+
+
+WITH 
+MEMBER [Measures].[Spending for employee] AS 
+    [Measures].[Salary]
+SELECT 
+{[Measures].[Spending for employee]} ON COLUMNS,
+NON EMPTY 
+    CROSSJOIN(
+        {[Dim Employee].[Department].[Department].ALLMEMBERS},
+        {[Dim Shift].[Shift Name].&[Evening]}) ON ROWS
+FROM 
+    (SELECT {[Dim Time].[The Year].[The Year]} ON COLUMNS
+     FROM [SALES HR])
+
+
+SELECT 
+NON EMPTY 
+    {[Measures].[Fact Sales Count]} * 
+    ([Dim Time].[The Year].[The Year].&[2013] * [Dim Time].[The Quarter].[The Quarter].ALLMEMBERS) ON COLUMNS,
+NON EMPTY 
+    CROSSJOIN(
+        [Dim Product].[Product Subcategory].[Product Subcategory].ALLMEMBERS,
+        [Dim Customer].[First Name].[First Name].ALLMEMBERS
+    ) ON ROWS
+FROM [SALES HR]
+
+SELECT 
+NON EMPTY 
+    {[Measures].[Training Hours]} * 
+    ([Dim Training].[Training Type].&[External] * [Dim Training].[Training Program Name].[Training Program Name].ALLMEMBERS) ON COLUMNS,
+NON EMPTY 
+    CROSSJOIN(**
+        [Dim Employee].[Employee ID].[Employee ID].ALLMEMBERS,
+        [Dim Shift].[Shift Name].[Shift Name].ALLMEMBERS
+    ) ON ROWS
+FROM [SALES HR]
+
+WITH 
+MEMBER [Measures].[Revenue Last Year] AS
+    ([Measures].[Revenue], [Dim_Time].[TheYear].CURRENTMEMBER.PREVMEMBER)
+
+
+SELECT 
+    [Dim Employee].[Employee ID].MEMBERS ON 0, 
+    [Dim Time].[The Month].MEMBERS ON 1
+FROM [SALES HR] 
+WHERE [Measures].[Sick Leave Hours]
+
+
+
+
+
+
+
+
+
+
+
+
